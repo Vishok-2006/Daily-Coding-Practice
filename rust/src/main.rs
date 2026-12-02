@@ -4,7 +4,7 @@ fn main(){
 
     let a ="smart";
     let b=25;
-    print!("{} :{}",a,b);
+    print!("{} :{}",a, b);
 
 
 
